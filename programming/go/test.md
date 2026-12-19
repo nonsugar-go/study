@@ -3,6 +3,10 @@
 - https://go.dev/blog/examples
 - https://pkg.go.dev/github.com/google/go-cmp/cmp
 - https://pkg.go.dev/reflect#DeepEqual
+
+## Cover
+
+- https://go.dev/blog/cover
 - https://dave.cheney.net/2019/05/07/prefer-table-driven-tests
 
 ```bash
@@ -10,6 +14,11 @@ go test -v -coverprofile=cover.out
 go tool cover -func=cover.out
 go tool cover -html=./cover.out -o cover.html
 ```
+
+## Go Fuzzing
+
+- https://go.dev/doc/security/fuzz/
+- https://go.dev/doc/tutorial/fuzz
 
 ## 標準出力のテスト
 
