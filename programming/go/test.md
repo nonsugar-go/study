@@ -9,7 +9,7 @@
 - https://go.dev/blog/cover
 - https://dave.cheney.net/2019/05/07/prefer-table-driven-tests
 
-```bash
+```zsh
 go test -v -coverprofile=cover.out
 go tool cover -func=cover.out
 go tool cover -html=./cover.out -o cover.html
@@ -18,6 +18,10 @@ go tool cover -html=./cover.out -o cover.html
 ## Benchmark
 
 - https://gobyexample.com/testing-and-benchmarking
+
+```zsh
+go test -bench=. -benchmem
+```
 
 ## Go Fuzzing
 
