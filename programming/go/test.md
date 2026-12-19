@@ -30,14 +30,19 @@ func TestTui_Title(t *testing.T) {
 }
 ```
 
-## bubbletea test
+## Testing tools
 
-- https://charm.sh/blog/teatest/
+- https://github.com/inancgumus/awesome-go#testing
 
-## Testify
+### Testify
 
 - https://github.com/stretchr/testify
 
 ```zsh
 go get github.com/stretchr/testify
 ```
+
+### bubbletea test
+
+- https://charm.sh/blog/teatest/
+
