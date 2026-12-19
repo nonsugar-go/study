@@ -41,8 +41,3 @@ func TestTui_Title(t *testing.T) {
 ```zsh
 go get github.com/stretchr/testify
 ```
-
-### bubbletea test
-
-- https://charm.sh/blog/teatest/
-
