@@ -1,6 +1,8 @@
 # Test
 
 - https://go.dev/blog/examples
+- https://pkg.go.dev/github.com/google/go-cmp/cmp
+- https://pkg.go.dev/reflect#DeepEqual
 - https://dave.cheney.net/2019/05/07/prefer-table-driven-tests
 
 ```bash
