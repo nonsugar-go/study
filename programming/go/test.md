@@ -15,6 +15,10 @@ go tool cover -func=cover.out
 go tool cover -html=./cover.out -o cover.html
 ```
 
+## Benchmark
+
+- https://gobyexample.com/testing-and-benchmarking
+
 ## Go Fuzzing
 
 - https://go.dev/doc/security/fuzz/
