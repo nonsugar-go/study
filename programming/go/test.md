@@ -18,6 +18,7 @@ go tool cover -html=./cover.out -o cover.html
 ## Benchmark
 
 - https://gobyexample.com/testing-and-benchmarking
+- https://pkg.go.dev/golang.org/x/perf/cmd/benchstat
 - https://go.dev/doc/diagnostics
 
 ```zsh
@@ -26,6 +27,9 @@ go test ./foo -bench=BenchmarkSomeFunc -benchmem -memprofile=mem.out
 go tool pprof -list SomeFunc mem.out
 
 go test ./foo -bench=BenchmarkSomeFunc -benchmem -count=20 >old.banchmark
+go test ./foo -bench=BenchmarkSomeFunc -benchmem -count=20 >new.banchmark
+go install golang.org/x/perf/cmd/benchstat@latest
+benchstat old.benchmark new.benchmark
 ```
 
 ## Go Fuzzing
