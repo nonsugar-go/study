@@ -30,6 +30,8 @@ go test ./foo -bench=BenchmarkSomeFunc -benchmem -count=20 >old.banchmark
 go test ./foo -bench=BenchmarkSomeFunc -benchmem -count=20 >new.banchmark
 go install golang.org/x/perf/cmd/benchstat@latest
 benchstat old.benchmark new.benchmark
+
+go test ./foo -run=TestSomeFunc -race -count=10
 ```
 
 ## Go Fuzzing
