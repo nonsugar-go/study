@@ -26,6 +26,11 @@
 
 - https://gobyexample.com/regular-expressions
 
+## encoding/json/v2
+
+- https://go.dev/blog/json
+- https://gobyexample.com/json
+
 ## text/templates
 
 - https://gobyexample.com/text-templates
