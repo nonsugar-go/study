@@ -2,6 +2,14 @@
 
 - https://pkg.go.dev/std
 
+## strings
+
+- https://pkg.go.dev/strings#example-Cut
+
+## strconv
+
+- https://pkg.go.dev/strconv#example-Atoi
+
 ## 乱数
 
 - https://pkg.go.dev/math/rand/v2#example-N
