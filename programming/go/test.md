@@ -10,7 +10,7 @@
 - https://dave.cheney.net/2019/05/07/prefer-table-driven-tests
 
 ```zsh
-go test -v -coverprofile=cover.out
+go test ./foo -v -coverprofile=cover.out
 go tool cover -func=cover.out
 go tool cover -html=./cover.out -o cover.html
 ```
@@ -20,9 +20,11 @@ go tool cover -html=./cover.out -o cover.html
 - https://gobyexample.com/testing-and-benchmarking
 
 ```zsh
-go test -bench=. -benchmem
-go test ./url -bench=BenchmarkSomeFunc -benchmem -memprofile=mem.out
+go test ./foo -bench=. -benchmem
+go test ./foo -bench=BenchmarkSomeFunc -benchmem -memprofile=mem.out
 go tool pprof -list SomeFunc mem.out
+
+go test ./foo -bench=BenchmarkSomeFunc -benchmem -count=20 >old.banchmark
 ```
 
 ## Go Fuzzing
