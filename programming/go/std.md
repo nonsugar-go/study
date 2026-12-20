@@ -11,6 +11,7 @@
 - https://pkg.go.dev/strings#example-Cut
 - https://pkg.go.dev/strings#example-Builder
 - https://pkg.go.dev/strings#Builder.Grow
+- https://pkg.go.dev/strings#NewReader
 - https://gobyexample.com/string-functions
 - https://gobyexample.com/string-formatting
 
