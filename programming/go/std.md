@@ -4,7 +4,7 @@
 
 ## 乱数
 
-- https://pkg.go.dev/math/rand/v2#IntN
+- https://pkg.go.dev/math/rand/v2#example-N
 
 ## バッファ
 
