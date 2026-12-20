@@ -8,6 +8,7 @@
 - https://pkg.go.dev/strings#example-Builder
 - https://pkg.go.dev/strings#Builder.Grow
 - https://gobyexample.com/string-functions
+- https://gobyexample.com/string-formatting
 
 ## bytes
 
