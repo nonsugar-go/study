@@ -20,3 +20,8 @@
 - https://pkg.go.dev/strings#Builder.Grow
 - https://pkg.go.dev/bytes#example-Buffer
 
+# 準標準ライブラリ
+
+## github.com/google/go-cmp
+
+- https://pkg.go.dev/github.com/google/go-cmp/cmp#example-Diff-Testing
