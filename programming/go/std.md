@@ -22,7 +22,7 @@
 
 - https://pkg.go.dev/math/rand/v2#example-N
 
-# 準標準ライブラリ
+# その他ライブラリ
 
 ## github.com/google/go-cmp
 
