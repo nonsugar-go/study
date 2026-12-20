@@ -32,6 +32,10 @@
 - https://go.dev/blog/json
 - https://gobyexample.com/json
 
+## encoding/xml
+
+- https://gobyexample.com/xml
+
 ## text/templates
 
 - https://gobyexample.com/text-templates
