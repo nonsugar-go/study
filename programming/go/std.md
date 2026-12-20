@@ -22,6 +22,10 @@
 
 - https://pkg.go.dev/math/rand/v2#example-N
 
+## text/templates
+
+- https://gobyexample.com/text-templates
+
 # その他ライブラリ
 
 ## github.com/google/go-cmp
