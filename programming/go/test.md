@@ -21,6 +21,8 @@ go tool cover -html=./cover.out -o cover.html
 
 ```zsh
 go test -bench=. -benchmem
+go test ./url -bench=BenchmarkSomeFunc -benchmem -memprofile=mem.out
+go tool pprof -list SomeFunc mem.out
 ```
 
 ## Go Fuzzing
