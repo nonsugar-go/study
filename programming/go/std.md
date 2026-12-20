@@ -2,6 +2,10 @@
 
 - https://pkg.go.dev/std
 
+## 乱数
+
+- https://pkg.go.dev/math/rand/v2#example-N
+
 ## strings
 
 - https://pkg.go.dev/strings#example-Cut
@@ -18,9 +22,9 @@
 
 - https://pkg.go.dev/strconv#example-Atoi
 
-## 乱数
+## regexp
 
-- https://pkg.go.dev/math/rand/v2#example-N
+- https://gobyexample.com/regular-expressions
 
 ## text/templates
 
