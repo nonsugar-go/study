@@ -10,6 +10,7 @@
 - https://dave.cheney.net/2019/05/07/prefer-table-driven-tests
 
 ```zsh
+go test ./foo -cover
 go test ./foo -v -coverprofile=cover.out
 go tool cover -func=cover.out
 go tool cover -html=./cover.out -o cover.html
