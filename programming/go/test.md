@@ -18,6 +18,7 @@ go tool cover -html=./cover.out -o cover.html
 ## Benchmark
 
 - https://gobyexample.com/testing-and-benchmarking
+- https://go.dev/doc/diagnostics
 
 ```zsh
 go test ./foo -bench=. -benchmem
