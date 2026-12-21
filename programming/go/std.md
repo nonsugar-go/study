@@ -48,11 +48,15 @@
 
 - https://gobyexample.com/text-templates
 
-# crypto/sha256
+## crypto/sha256
 
 - https://gobyexample.com/sha256-hashes
 
-# net/url
+## encoding/base64
+
+- https://gobyexample.com/base64-encoding
+
+## net/url
 
 - https://gobyexample.com/url-parsing
 
