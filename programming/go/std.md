@@ -2,9 +2,13 @@
 
 - https://pkg.go.dev/std
 
-## 乱数
+## math/rand/v2
 
 - https://pkg.go.dev/math/rand/v2#example-N
+
+## time
+
+- https://gobyexample.com/time
 
 ## strings
 
