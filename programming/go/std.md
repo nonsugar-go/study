@@ -9,6 +9,7 @@
 ## time
 
 - https://gobyexample.com/time
+- https://gobyexample.com/epoch
 
 ## strings
 
