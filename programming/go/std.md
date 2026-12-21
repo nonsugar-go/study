@@ -5,6 +5,7 @@
 ## math/rand/v2
 
 - https://pkg.go.dev/math/rand/v2#example-N
+- https://gobyexample.com/random-numbers
 
 ## time
 
