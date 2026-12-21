@@ -48,6 +48,10 @@
 
 - https://gobyexample.com/text-templates
 
+# net/url
+
+- https://gobyexample.com/url-parsing
+
 # その他ライブラリ
 
 ## github.com/google/go-cmp
