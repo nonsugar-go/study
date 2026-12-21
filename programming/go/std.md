@@ -29,6 +29,7 @@
 ## strconv
 
 - https://pkg.go.dev/strconv#example-Atoi
+- https://gobyexample.com/number-parsing
 
 ## regexp
 
