@@ -422,10 +422,10 @@ ln -sf ~/CTF/jadx-1.5.6/bin/jadx{,-gui} ~/CTF/bin
 - https://github.com/NationalSecurityAgency/ghidra
 
 ```zsh
-curl -LO https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.1.4_build/ghidra_12.1.4_PUBLIC_20260921.zip
-unzip ./ghidra_12.1.4_PUBLIC_20260921.zip -d ~/CTF
-rm ./ghidra_12.1.4_PUBLIC_20260921.zip
-ln -sf ~/CTF/ghidra_12.1.4_PUBLIC/ghidraRun ~/CTF/bin/ghidra
+curl -LO https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip
+unzip ghidra_12.2_PUBLIC_20261016.zip -d ~/CTF
+rm ./ghidra_12.2_PUBLIC_20261016.zip
+ln -sf ~/CTF/ghidra_12.2_PUBLIC/ghidraRun ~/CTF/bin/ghidra
 ```
 
 ### IDA Free
@@ -521,9 +521,9 @@ $ vi foo.cpp
 - https://go.dev/doc/install
 
 ```zsh
-curl -LO https://go.dev/dl/go1.27.4.linux-amd64.tar.gz
-sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.27.4.linux-amd64.tar.gz
-rm ./go1.27.4.linux-amd64.tar.gz
+curl -LO https://go.dev/dl/go1.27.5.linux-amd64.tar.gz
+sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.27.5.linux-amd64.tar.gz
+rm ./go1.27.5.linux-amd64.tar.gz
 ```
 
 ```zsh
