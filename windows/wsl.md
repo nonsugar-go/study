@@ -300,9 +300,10 @@ mkdir -p ~/CTF/bin
 ```zsh
 sudo apt install 7zip bat bind9-dnsutils build-essential cmake \
   docker-compose-v2 fonts-noto-cjk gcc-multilib gdb gdbserver gobuster \
-  hashcat hexer jq libimage-exiftool-perl libxml2-utils ltrace nasm ncal nmap \
-  openjdk-25-jdk openvpn poppler-utils python3-venv qpdf ruby-full socat \
-  sqlite3 sqlmap strace tcpdump tshark unzip w3m wabt wireshark yq z80dasm zip
+  hashcat hexer jq libimage-exiftool-perl libxml2-utils ltrace mpack nasm \
+  ncal nmap openjdk-25-jdk openvpn poppler-utils python3-venv qpdf ruby-full \
+  socat sqlite3 sqlmap strace tcpdump tshark unzip w3m wabt wireshark yq \
+  z80dasm zip
 ```
 
 ```zsh
