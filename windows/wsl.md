@@ -428,6 +428,8 @@ rm ./ghidra_12.2_PUBLIC_20261016.zip
 ln -sf ~/CTF/ghidra_12.2_PUBLIC/ghidraRun ~/CTF/bin/ghidra
 ```
 
+- CodeBrowser > Edit > Tool Options > Listing Fields > Operands Field > Markup Register Variable References: チェックを外す
+
 ### IDA Free
 
 - https://hex-rays.com/ida-free
