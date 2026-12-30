@@ -324,6 +324,7 @@ uv self update  ## for update
 ```zsh
 uv tool install flask-unsign
 uv tool install git+https://github.com/RsaCtfTool/RsaCtfTool
+uv tool install git-dumper
 uv tool install ropper
 uv tool install ruff
 uv tool upgrade --all  # for update
