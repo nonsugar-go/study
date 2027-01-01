@@ -17,6 +17,7 @@ console.log('normalize(%s): %s', p4, path.win32.normalize(p4));
 ```
 
 - https://nodejs.org/docs/latest-v26.x/api/fs.html
+- https://nodejs.org/docs/latest-v26.x/api/fs.html#fsreadfilesyncpath-options
 
 ```javascript
 ```
