@@ -16,8 +16,8 @@ console.log('join(%s, %s): %s', p2, p3, path.win32.join(p2, p3));
 console.log('normalize(%s): %s', p4, path.win32.normalize(p4));
 ```
 
-- https://nodejs.org/docs/latest-v26.x/api/fs.html
 - https://nodejs.org/docs/latest-v26.x/api/fs.html#fsreadfilesyncpath-options
+- https://nodejs.org/docs/latest-v26.x/api/fs.html#fswritefilesyncfile-data-options
 
 ```javascript
 ```
