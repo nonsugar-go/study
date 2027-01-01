@@ -1,6 +1,6 @@
 # File
 
-- https://nodejs.org/docs/latest-v24.x/api/path.html
+- https://nodejs.org/docs/latest-v26.x/api/path.html
 
 ```javascript
 // # パス文字列
@@ -16,7 +16,7 @@ console.log('join(%s, %s): %s', p2, p3, path.win32.join(p2, p3));
 console.log('normalize(%s): %s', p4, path.win32.normalize(p4));
 ```
 
-- https://nodejs.org/docs/latest-v24.x/api/fs.html
+- https://nodejs.org/docs/latest-v26.x/api/fs.html
 
 ```javascript
 ```
