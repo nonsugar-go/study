@@ -6,7 +6,7 @@
 
 ## 公式ドキュメント
 
-- https://nodejs.org/docs/latest-v24.x/api/index.html
+- https://nodejs.org/docs/latest-v26.x/api/
 
 | Stability | Description |
 |--|--|
