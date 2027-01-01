@@ -18,6 +18,8 @@ console.log('normalize(%s): %s', p4, path.win32.normalize(p4));
 
 - https://nodejs.org/docs/latest-v26.x/api/fs.html#fsreadfilesyncpath-options
 - https://nodejs.org/docs/latest-v26.x/api/fs.html#fswritefilesyncfile-data-options
+- https://nodejs.org/docs/latest-v26.x/api/fs.html#fsreadfilepath-options-callback
+- https://nodejs.org/docs/latest-v26.x/api/fs.html#fswritefilefile-data-options-callback
 
 ```javascript
 ```
