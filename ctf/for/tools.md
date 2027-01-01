@@ -96,11 +96,18 @@ sudo apt install 7zip
 7z e -pPASSWORD a.zip
 ```
 
+## munpack
+
+```zsh
+sudo apt install mpack
+munpack -C ./ *.eml
+```
+
 ## Binwalk
 
 ```zsh
 sudo apt install binwalk
-binwalk -e foo.jpg
+binwalk3 -e foo.jpg
 ```
 
 ## pngcheck
