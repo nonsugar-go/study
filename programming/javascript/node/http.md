@@ -22,7 +22,7 @@ console.log('searchParams.get:', url.searchParams.get('lang'))
 
 - https://nodejs.org/docs/latest-v26.x/api/http.html#httpcreateserveroptions-requestlistener
 - https://nodejs.org/docs/latest-v26.x/api/http.html#serverlisten
-- https://nodejs.org/docs/latest-v26.x/api/http.html#class-httpserverresponse
+- https://nodejs.org/docs/latest-v26.x/api/http.html#responsewriteheadstatuscode-statusmessage-headers
 
 ```javascript
 const http = require('http');
