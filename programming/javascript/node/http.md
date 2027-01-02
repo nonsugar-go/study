@@ -2,7 +2,7 @@
 
 # Url
 
-- https://nodejs.org/docs/latest-v24.x/api/url.html
+- https://nodejs.org/docs/latest-v26.x/api/url.html
 
 ```javascript
 const { URL } = require('url');
@@ -20,7 +20,7 @@ console.log('searchParams.get:', url.searchParams.get('lang'))
 
 # http.Server
 
-- https://nodejs.org/docs/latest-v24.x/api/http.html#class-httpserver
+- https://nodejs.org/docs/latest-v26.x/api/http.html#class-httpserver
 
 ```javascript
 const http = require('http');
