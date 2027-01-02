@@ -20,7 +20,8 @@ console.log('searchParams.get:', url.searchParams.get('lang'))
 
 # http.Server
 
-- https://nodejs.org/docs/latest-v26.x/api/http.html#class-httpserver
+- https://nodejs.org/docs/latest-v26.x/api/http.html#httpcreateserveroptions-requestlistener
+- https://nodejs.org/docs/latest-v26.x/api/http.html#serverlisten
 
 ```javascript
 const http = require('http');
